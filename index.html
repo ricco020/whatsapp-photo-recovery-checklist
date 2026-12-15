@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WhatsApp deleted photos: recovery checklist (no backup)</title><meta name="description" content="A browser checklist for recovering deleted WhatsApp photos without a backup: what to check first, in order, with a score of your realistic odds."><style>body{font:16px/1.5 Georgia,serif;max-width:640px;margin:2rem auto;padding:0 1rem;color:#1b1b1b}label{display:block;padding:.5rem 0;border-bottom:1px solid #ddd}#r{font-weight:bold;margin:1rem 0;padding:.8rem;background:#eef5ee}</style></head><body>
+<h1>WhatsApp deleted photos: what to check, in order</h1>
+<p>Tick what applies to you. Nothing leaves your browser.</p>
+<div id="l"></div><div id="r">Tick the boxes that apply.</div>
+<p>Full step-by-step guides: <a href="https://www.save-my-disk.com/en/blog/recover-whatsapp-deleted-photos-without-backup">recover WhatsApp deleted photos without a backup</a> and <a href="https://www.save-my-disk.com/en/blog/recover-deleted-whatsapp-photos">recover deleted WhatsApp photos (Android and iPhone)</a>.</p>
+<script>
+var q=[["I put the phone in airplane mode and stopped using WhatsApp",2],["I checked the phone's WhatsApp/Media folder and the gallery trash",3],["The sender or a group member still has the photo, I asked them",4],["WhatsApp Web or Desktop was open on a computer, I checked its cache and downloads",2],["A Google Drive or iCloud backup exists from before the deletion",4],["Less than 72 hours have passed",1]];
+var l=document.getElementById('l');q.forEach(function(x,i){l.insertAdjacentHTML('beforeend','<label><input type="checkbox" data-i="'+i+'"> '+x[0]+'</label>')});
+l.onchange=function(){var s=0;[].forEach.call(l.querySelectorAll('input:checked'),function(c){s+=q[c.dataset.i][1]});
+document.getElementById('r').textContent=s>=7?'Good odds: restore or ask the sender first.':s>=3?'Mixed odds: finish the unchecked steps before trying recovery software.':'Low odds so far: do the first three steps now, before anything else writes to the phone.'};
+</script></body></html>
